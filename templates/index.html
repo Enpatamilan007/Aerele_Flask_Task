@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="p-4 bg-light rounded-3">
+    <h1 class="display-6">Inventory Management</h1>
+    <p class="lead">Use the navigation to manage Products, Locations, and Movements.</p>
+    <div class="mt-3">
+        <a class="btn btn-primary me-2" href="{{ url_for('list_products') }}">Manage Products</a>
+        <a class="btn btn-primary me-2" href="{{ url_for('list_locations') }}">Manage Locations</a>
+        <a class="btn btn-primary me-2" href="{{ url_for('list_movements') }}">Record Movement</a>
+        <a class="btn btn-success" href="{{ url_for('report_balances') }}">View Report</a>
+    </div>
+</div>
+{% endblock %}
